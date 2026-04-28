@@ -1,0 +1,6 @@
+streamlit>=1.36
+pandas>=2.2
+requests>=2.32
+pydeck>=0.9
+kiwipiepy>=0.20
+python-dotenv>=1.0
